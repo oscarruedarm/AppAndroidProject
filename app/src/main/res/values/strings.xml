@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Practica_Oscar_rueda</string>
+    <string name="editar_nota">Editar nota</string>
+    <string name="titulo">BlocNotas</string>
+    <string name="email">email</string>
+    <string name="password">password</string>
+    <string name="login">Login</string>
+    <string name="resgister">Register</string>
+    <string name="escribe_tu_nota">Escribe tu nota</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="guardar">Guardar</string>
+    <string name="ajustes">Ajustes</string>
+    <string name="modo_oscuro">Modo oscuro</string>
+    <string name="recordar_usuario">Recordar usuario</string>
+    <string name="eliminar_nota">Eliminar nota</string>
+    <string name="seguro_que_quieres_eliminar_esta_nota">¿Seguro que quieres eliminar esta nota?</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="escribe_aqu_tu_nota">Escribe aquí tu nota</string>
+    <string name="a_adir">Añadir</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+</resources>
