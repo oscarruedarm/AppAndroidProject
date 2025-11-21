@@ -78,10 +78,8 @@ class MainActivity : AppCompatActivity() {
 
     private fun registerUser(){
         binding.btnRegister.setOnClickListener {
-
             val email = binding.etEmail.text.toString().trim()
             val password = binding.etPassword.text.toString().trim()
-
             //validamos campos vacios
             if (email.isEmpty() || password.isEmpty()) {
                 Toast.makeText(this, "Por favor, rellena todos los campos", Toast.LENGTH_SHORT)
@@ -111,6 +109,14 @@ class MainActivity : AppCompatActivity() {
             val password = binding.etPassword.text.toString()
             lifecycleScope.launch {
                 val usuario = usuarioDao.getUserByEmailAndPassword(email, password)
+                //validamos si el usuario existe
+                val usuarioNoRegistrado = usuarioDao.findUserByEmail(email)
+                if (usuarioNoRegistrado == null) {
+                    Toast.makeText(this@MainActivity, "El usuario no está registrado", Toast.LENGTH_SHORT)
+                        .show()
+                    return@launch
+                }
+                //validamos si las credenciales son correctas
                 if (usuario != null && usuario.password == password) {
                     Toast.makeText(this@MainActivity, "Inicio de sesión exitoso", Toast.LENGTH_SHORT)
                         .show()
